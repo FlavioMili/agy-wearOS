@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 480" width="880" height="480">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#161B22"/>
+    </linearGradient>
+    <linearGradient id="phoneFrame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3C4043"/>
+      <stop offset="100%" stop-color="#1F2124"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="880" height="480" rx="24" fill="url(#bg2)"/>
+
+  <!-- Left Phone: Gemini-style Live Conversation + Floating Approval Card -->
+  <g transform="translate(80, 24)">
+    <rect x="0" y="0" width="280" height="432" rx="34" fill="url(#phoneFrame)"/>
+    <rect x="8" y="8" width="264" height="416" rx="28" fill="#131314"/>
+    <!-- Camera hole -->
+    <circle cx="140" cy="22" r="5" fill="#000000"/>
+    <!-- Top Bar -->
+    <text x="24" y="54" fill="#9AA0A6" font-family="system-ui, sans-serif" font-size="18">☰</text>
+    <text x="116" y="53" text-anchor="middle" fill="#E3E3E3" font-family="system-ui, sans-serif" font-size="16" font-weight="500">Antigravity</text>
+    <rect x="164" y="40" width="50" height="18" rx="9" fill="#1E1F20"/>
+    <circle cx="174" cy="49" r="3.5" fill="#1E8E3E"/>
+    <text x="194" y="53" text-anchor="middle" fill="#C4C7C5" font-family="system-ui, sans-serif" font-size="10">Auto</text>
+
+    <!-- Agent Switcher Pills -->
+    <rect x="20" y="68" width="96" height="26" rx="13" fill="#282A2C" stroke="#F9AB00" stroke-width="1"/>
+    <circle cx="32" cy="81" r="3.5" fill="#F9AB00"/>
+    <text x="42" y="85" fill="#E3E3E3" font-family="system-ui, sans-serif" font-size="11" font-weight="500">agy-watch</text>
+    <rect x="124" y="68" width="96" height="26" rx="13" fill="none" stroke="#2C2E30" stroke-width="1"/>
+    <circle cx="136" cy="81" r="3.5" fill="#1E8E3E"/>
+    <text x="146" y="85" fill="#C4C7C5" font-family="system-ui, sans-serif" font-size="11">api-service</text>
+
+    <!-- User Prompt Bubble -->
+    <rect x="74" y="110" width="184" height="40" rx="18" fill="#1E1F20"/>
+    <text x="88" y="128" fill="#E3E3E3" font-family="system-ui, sans-serif" font-size="11">Run the full test suite and</text>
+    <text x="88" y="142" fill="#E3E3E3" font-family="system-ui, sans-serif" font-size="11">build the release binary.</text>
+
+    <!-- Assistant Full-Width Editorial Text -->
+    <circle cx="30" cy="176" r="8" fill="#3186FF"/>
+    <text x="46" y="176" fill="#E3E3E3" font-family="system-ui, sans-serif" font-size="11" font-weight="600">Verification Summary</text>
+    <text x="46" y="194" fill="#C4C7C5" font-family="system-ui, sans-serif" font-size="11">• Go race detector suite passed</text>
+    <text x="46" y="210" fill="#C4C7C5" font-family="system-ui, sans-serif" font-size="11">• Cross-compiled Linux &amp; macOS</text>
+    <text x="46" y="226" fill="#C4C7C5" font-family="system-ui, sans-serif" font-size="11">Ready to package release artifacts.</text>
+
+    <!-- Floating Permission Triage Card -->
+    <rect x="18" y="266" width="244" height="142" rx="22" fill="#1A1B1E" stroke="#2C2E30" stroke-width="1"/>
+    <rect x="30" y="278" width="96" height="22" rx="11" fill="#3A280A"/>
+    <text x="78" y="293" text-anchor="middle" fill="#FDD663" font-family="system-ui, sans-serif" font-size="10" font-weight="600">run_command</text>
+    <text x="134" y="293" fill="#9AA0A6" font-family="system-ui, sans-serif" font-size="11">agy-watch</text>
+    <rect x="30" y="308" width="220" height="36" rx="10" fill="#1E1F20"/>
+    <text x="40" y="330" fill="#E3E3E3" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11">make release-all</text>
+    <!-- Deny / Allow Buttons -->
+    <rect x="30" y="356" width="104" height="36" rx="18" fill="none" stroke="#444746" stroke-width="1"/>
+    <text x="82" y="378" text-anchor="middle" fill="#E3E3E3" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Deny</text>
+    <rect x="146" y="356" width="104" height="36" rx="18" fill="#1A73E8"/>
+    <text x="198" y="378" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Allow</text>
+  </g>
+
+  <!-- Right Feature Callouts -->
+  <g transform="translate(410, 64)">
+    <text x="0" y="28" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="700">Gemini-Style Companion</text>
+    <text x="0" y="54" fill="#8B949E" font-family="system-ui, -apple-system, sans-serif" font-size="14">Built for Pixel phones &amp; Pixel Watch (Wear OS 3+)</text>
+
+    <g transform="translate(0, 96)">
+      <circle cx="10" cy="10" r="6" fill="#34A853"/>
+      <text x="28" y="14" fill="#E6EDF3" font-family="system-ui, sans-serif" font-size="15" font-weight="600">Zero-buzz desk presence</text>
+      <text x="28" y="34" fill="#8B949E" font-family="system-ui, sans-serif" font-size="13">Silently syncs Watch Tile when active (&lt; 15s idle).</text>
+    </g>
+
+    <g transform="translate(0, 166)">
+      <circle cx="10" cy="10" r="6" fill="#FBBC04"/>
+      <text x="28" y="14" fill="#E6EDF3" font-family="system-ui, sans-serif" font-size="15" font-weight="600">Instant away-from-desk triage</text>
+      <text x="28" y="34" fill="#8B949E" font-family="system-ui, sans-serif" font-size="13">2-line watch card + direct notification Allow / Deny.</text>
+    </g>
+
+    <g transform="translate(0, 236)">
+      <circle cx="10" cy="10" r="6" fill="#4285F4"/>
+      <text x="28" y="14" fill="#E6EDF3" font-family="system-ui, sans-serif" font-size="15" font-weight="600">Live conversation reader &amp; voice prompts</text>
+      <text x="28" y="34" fill="#8B949E" font-family="system-ui, sans-serif" font-size="13">Mirrors Antigravity App &amp; CLI chats + Wear RemoteInput.</text>
+    </g>
+
+    <g transform="translate(0, 306)">
+      <circle cx="10" cy="10" r="6" fill="#EA4335"/>
+      <text x="28" y="14" fill="#E6EDF3" font-family="system-ui, sans-serif" font-size="15" font-weight="600">Fail-closed safety by design</text>
+      <text x="28" y="34" fill="#8B949E" font-family="system-ui, sans-serif" font-size="13">Timeout, bad JSON, or disconnect always denies safely.</text>
+    </g>
+  </g>
+</svg>

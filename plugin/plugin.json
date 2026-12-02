@@ -1,0 +1,16 @@
+{
+  "name": "agy-watch",
+  "displayName": "agy-watch (Wear OS Triage)",
+  "description": "Presence-aware Pixel Watch / Wear OS triage and remote tool approval companion for Google Antigravity.",
+  "version": "0.1.0",
+  "logo": "assets/logo.svg",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/agy-watch/agy-watch"
+  },
+  "suggestedPrompts": [
+    "Check whether the agy-watch daemon is running on 127.0.0.1:8765",
+    "Generate a fresh agy-watch QR pairing code for my phone",
+    "Run the agy-watch daemon unit tests"
+  ]
+}

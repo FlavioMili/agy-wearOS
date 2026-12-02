@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">agy-watch</string>
+    <string name="tile_label">Antigravity Status</string>
+    <string name="tile_description">Shows live running and blocked Antigravity agent sessions</string>
+</resources>

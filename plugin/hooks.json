@@ -1,0 +1,30 @@
+{
+  "agy-watch": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "agy-watch hook session-start",
+        "timeout": 5
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "run_command|write_to_file|replace_file_content|multi_replace_file_content",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "agy-watch hook pre-tool",
+            "timeout": 300
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "agy-watch hook stop",
+        "timeout": 10
+      }
+    ]
+  }
+}

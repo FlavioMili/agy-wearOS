@@ -1,0 +1,27 @@
+# Go binaries & test artifacts
+/bin/
+/daemon/agy-watch
+*.exe
+*.test
+*.out
+coverage.txt
+
+# Android / Gradle
+.gradle/
+**/build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*~

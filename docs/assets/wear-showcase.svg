@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#161B22"/>
+    </linearGradient>
+    <linearGradient id="bezel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3C4043"/>
+      <stop offset="50%" stop-color="#202124"/>
+      <stop offset="100%" stop-color="#5F6368"/>
+    </linearGradient>
+    <linearGradient id="agyMark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4285F4"/>
+      <stop offset="50%" stop-color="#34A853"/>
+      <stop offset="100%" stop-color="#FBBC04"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="360" rx="24" fill="url(#bg)"/>
+
+  <!-- Watch 1: ProtoLayout 1.4.2 Tile -->
+  <g transform="translate(170, 170)">
+    <circle r="132" fill="url(#bezel)"/>
+    <circle r="122" fill="#000000"/>
+    <!-- Crown -->
+    <rect x="128" y="-16" width="10" height="32" rx="4" fill="#5F6368"/>
+    <text x="0" y="-76" text-anchor="middle" fill="#9AA0A6" font-family="system-ui, -apple-system, sans-serif" font-size="13">11:42</text>
+    <text x="0" y="-36" text-anchor="middle" fill="#9AA0A6" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="500">agy-watch</text>
+    <rect x="-94" y="-18" width="188" height="44" rx="22" fill="#3E2208"/>
+    <text x="0" y="9" text-anchor="middle" fill="#FDD663" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">2 running · 1 blocked</text>
+    <text x="0" y="50" text-anchor="middle" fill="#E0E0E0" font-family="system-ui, -apple-system, sans-serif" font-size="12">agy-watch: run_command</text>
+    <text x="0" y="158" text-anchor="middle" fill="#8B949E" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">ProtoLayout 1.4.2 Tile</text>
+  </g>
+
+  <!-- Watch 2: 2-Line Triage Approval Card -->
+  <g transform="translate(480, 170)">
+    <circle r="132" fill="url(#bezel)"/>
+    <circle r="122" fill="#000000"/>
+    <rect x="128" y="-16" width="10" height="32" rx="4" fill="#5F6368"/>
+    <text x="0" y="-82" text-anchor="middle" fill="#9AA0A6" font-family="system-ui, -apple-system, sans-serif" font-size="12">11:42</text>
+    <text x="0" y="-56" text-anchor="middle" fill="#9AA0A6" font-family="system-ui, -apple-system, sans-serif" font-size="12">agy-watch · 284s</text>
+    <!-- Line 1: toolCall.name -->
+    <text x="0" y="-20" text-anchor="middle" fill="#FDD663" font-family="ui-monospace, SFMono-Regular, monospace" font-size="16" font-weight="700">run_command</text>
+    <!-- Line 2: compact command summary -->
+    <text x="0" y="4" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12">rm -rf dist &amp;&amp; make build</text>
+    <!-- Large Allow / Deny Buttons -->
+    <rect x="-94" y="28" width="88" height="44" rx="22" fill="#EA4335"/>
+    <text x="-50" y="55" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">Deny</text>
+    <rect x="6" y="28" width="88" height="44" rx="22" fill="#34A853"/>
+    <text x="50" y="55" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">Allow</text>
+    <text x="0" y="158" text-anchor="middle" fill="#8B949E" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">2-Line Wrist Triage</text>
+  </g>
+
+  <!-- Watch 3: Wear OS Inbox + Voice/Keyboard Input -->
+  <g transform="translate(790, 170)">
+    <circle r="132" fill="url(#bezel)"/>
+    <circle r="122" fill="#000000"/>
+    <rect x="128" y="-16" width="10" height="32" rx="4" fill="#5F6368"/>
+    <text x="0" y="-82" text-anchor="middle" fill="#81C995" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">2 running · 0 blocked</text>
+    <!-- Voice / Type Prompt Chip -->
+    <rect x="-86" y="-64" width="172" height="32" rx="16" fill="#173B66"/>
+    <text x="0" y="-44" text-anchor="middle" fill="#8AB4F8" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600">Voice / Type Prompt</text>
+    <!-- Session Card 1 -->
+    <rect x="-94" y="-22" width="188" height="54" rx="18" fill="#1F242D"/>
+    <circle cx="-74" cy="-6" r="4" fill="#81C995"/>
+    <text x="-64" y="-2" fill="#81C995" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="600">run_command</text>
+    <text x="-78" y="14" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700">agy-watch</text>
+    <text x="-78" y="27" fill="#DADCE0" font-family="system-ui, -apple-system, sans-serif" font-size="10">All unit tests passed cleanly.</text>
+    <!-- Session Card 2 -->
+    <rect x="-86" y="40" width="172" height="44" rx="18" fill="#1F242D"/>
+    <circle cx="-68" cy="54" r="4" fill="#9AA0A6"/>
+    <text x="-58" y="58" fill="#9AA0A6" font-family="system-ui, -apple-system, sans-serif" font-size="10">Recent</text>
+    <text x="-70" y="74" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700">api-gateway</text>
+    <text x="0" y="158" text-anchor="middle" fill="#8B949E" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">Inbox &amp; Voice Prompt</text>
+  </g>
+</svg>
